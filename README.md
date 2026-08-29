@@ -146,7 +146,7 @@ Designed a multi-page user journey with custom canvas layouts, metric cards, and
 ## Detailed Dashboard Breakdown
 
 ### Page 1: Listing Growth & Product Lifecycle Tracking
-![Page 1 Preview](screenshots/Screenshot%202026-08-27%20153157.png)
+![Page 1 Preview](https://github.com/jyoti2225/Global-Airbnb-Performance-Dashboard/blob/5bccbc4d75994810092ddf0d902db3a5ba778c4b/Screenshot%202026-08-27%20153157.png)
 
 - **Historical Trajectory (2008–2015):** Tracks initial adoption starting in 2008, moving into rapid market expansion, and hitting peak supply growth in 2015.
 - **Regulatory Correction (2016–2017):** Captures the growth plateau caused by municipal short-term rental restrictions in major global markets. Despite supply growth deceleration, Airbnb achieved net profitability during H2 2016.
