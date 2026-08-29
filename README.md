@@ -156,7 +156,7 @@ Designed a multi-page user journey with custom canvas layouts, metric cards, and
 ---
 
 ### Page 2: Market Concentration & Hotel Price Benchmarking
-![Page 2 Preview](screenshots/Screenshot%202026-08-27%20153322.png)
+![Page 2 Preview](https://github.com/jyoti2225/Global-Airbnb-Performance-Dashboard/blob/c6450a89c55cd9910187d76885b065ca12cae8d4/Screenshot%202026-08-27%20153322.png)
 
 - **Geographic Pareto Analysis:** Demonstrates that Paris, New York City, and Sydney represent the primary market concentration, holding nearly 50% of total global listings and generating 48% of total guest reviews.
 - **Hotel vs. Short-Term Rental Pricing Discrepancy:**
@@ -170,7 +170,7 @@ Designed a multi-page user journey with custom canvas layouts, metric cards, and
 ---
 
 ### Page 3: Customer Order Frequency & Seasonal Travel Patterns
-![Page 3 Preview](screenshots/Screenshot%202026-08-27%20153359.png)
+![Page 3 Preview](https://github.com/jyoti2225/Global-Airbnb-Performance-Dashboard/blob/c6450a89c55cd9910187d76885b065ca12cae8d4/Screenshot%202026-08-27%20153359.png)
 
 - **Review Frequency Distribution:**
   - **86.5%** of guest profiles submit only 1 review.
