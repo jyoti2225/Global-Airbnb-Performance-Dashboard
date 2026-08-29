@@ -146,12 +146,18 @@ Designed a multi-page user journey with custom canvas layouts, metric cards, and
 ## Detailed Dashboard Breakdown
 
 ### Page 1: Listing Growth & Product Lifecycle Tracking
+![Page 1 Preview](screenshots/Screenshot%202026-08-27%20153157.png)
+
 - **Historical Trajectory (2008–2015):** Tracks initial adoption starting in 2008, moving into rapid market expansion, and hitting peak supply growth in 2015.
 - **Regulatory Correction (2016–2017):** Captures the growth plateau caused by municipal short-term rental restrictions in major global markets. Despite supply growth deceleration, Airbnb achieved net profitability during H2 2016.
 - **Reinvention & COVID-19 Impact (2018–2020):** Displays a brief market recovery in 2018 followed by a steep contraction in early 2020 due to global travel disruptions.
 - **Property Type Dynamics:** Breaks down market adoption trends across four distinct inventory categories: Entire Place, Private Room, Shared Room, and Hotel Room.
 
+---
+
 ### Page 2: Market Concentration & Hotel Price Benchmarking
+![Page 2 Preview](screenshots/Screenshot%202026-08-27%20153322.png)
+
 - **Geographic Pareto Analysis:** Demonstrates that Paris, New York City, and Sydney represent the primary market concentration, holding nearly 50% of total global listings and generating 48% of total guest reviews.
 - **Hotel vs. Short-Term Rental Pricing Discrepancy:**
   - **Hotel Room Average:** $800 / night
@@ -161,7 +167,11 @@ Designed a multi-page user journey with custom canvas layouts, metric cards, and
   - *Insight:* High hotel room rates ($800/night) serve as the primary catalyst for elevated Airbnb listing density in European cities like Paris.
 - **Superhost Operations:** Analyzes Superhost adoption variations across destinations, ranging from lower concentrations in Paris (23.1%) to high adoption rates in Rome (58.3%).
 
+---
+
 ### Page 3: Customer Order Frequency & Seasonal Travel Patterns
+![Page 3 Preview](screenshots/Screenshot%202026-08-27%20153359.png)
+
 - **Review Frequency Distribution:**
   - **86.5%** of guest profiles submit only 1 review.
   - **98.8%** of guest profiles submit 3 or fewer reviews.
@@ -193,6 +203,6 @@ Designed a multi-page user journey with custom canvas layouts, metric cards, and
 ## Conclusion & Author
 This project demonstrates end-to-end expertise in business intelligence, data modeling, DAX engineering, and executive data storytelling.
 
-* **Author:** Jyoti 
+* **Author:** Jyoti Dhalia
 * **Primary Tool:** Microsoft Power BI Desktop
-* **Repository Status:** Completed 
+* **Repository Status:** Completed
